@@ -34,11 +34,13 @@ body {
     padding: clamp(1.25rem, 3vw, 1.875rem);
     gap: 1.25rem;
     min-height: 60vh;
+    flex-wrap: wrap;
 }
 
 
 nav {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
 
 }
