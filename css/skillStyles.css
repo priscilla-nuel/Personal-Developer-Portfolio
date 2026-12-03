@@ -40,6 +40,8 @@ nav {
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
+    gap: 2rem;
+    padding: clamp(1rem, 1vw, 3.125rem);
 
 }
 
