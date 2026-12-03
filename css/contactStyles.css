@@ -1,0 +1,103 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-bg: linear-gradient(135deg,
+            #E2E6EC 0%,
+            #CFD5DF 55%,
+            #BCC4D0 100%);
+    --primary-container: #F1F1F1;
+    --primary-innerContainer: #dec7ed;
+    --accent-purple: #7900C8;
+}
+
+body {
+    margin: 0 auto;
+    padding: clamp(1rem, 4vw, 3.125rem);
+    background: var(--primary-bg);
+    background-attachment: fixed;
+    color: black;
+    height: 200vh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 50rem;
+    background-color: var(--primary-container);
+    border-radius: 0.625rem;
+    padding: clamp(1.25rem, 3vw, 1.875rem);
+    gap: 1.25rem;
+    min-height: 60vh;
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+nav a {
+    text-decoration: none;
+
+}
+
+nav h5 {
+    margin: 0;
+    color: #7900C8;
+}
+
+main {
+    background-color: var(--primary-innerContainer);
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    padding: clamp(1rem, 4vw, 3.125rem);
+    border-radius: 0.675rem;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+form textarea,
+form input,
+form button {
+    width: 100%;
+    padding: 0.5rem;
+}
+
+.sub-main {
+    border-radius: 0.675rem;
+    color: var(--accent-purple);
+    font-weight: 800;
+    max-width: 15rem;
+    padding: 4em;
+
+}
+
+.sub-main h2:hover {
+    transform: translateY(-0.25rem);
+    box-shadow: 0 0.5rem 1rem rgba(121, 0, 200, 0.15);
+}
+
+#submit {
+    background-color: var(--accent-purple);
+    color: #F1F1F1;
+    font-weight: 500;
+    padding: 0.5em 1em;
+    border: none;
+    cursor: pointer;
+}
+
+form {
+    max-width: 20rem;
+}
